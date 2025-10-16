@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Qutub Minar - UNESCO World Heritage Site</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Qutub Minar 🇮🇳</h1>
+            <p>A Timeless Symbol of Indo-Islamic Architecture in Delhi</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section id="overview" class="card">
+            <h2><i class="fas fa-eye"></i> Overview</h2>
+            <img src="1000135966.jpg" alt="The Qutub Minar, a tall, brick minaret in Delhi, India." class="monument-img">
+            <p>The *Qutub Minar* is a magnificent minaret and 'victory tower' that anchors the Qutub Complex, a UNESCO World Heritage Site. Standing at *72.5 meters*, it is the tallest brick minaret in the world, renowned for its tapering design, distinctive fluting, and extensive calligraphic inscriptions.</p>
+        </section>
+
+        <section id="history" class="card">
+            <h2><i class="fas fa-history"></i> History of Construction</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <h3>1192 CE: Foundation <span class="ruler">Qutb-ud-din Aibak</span></h3>
+                    <p>Construction began as a victory tower to mark the start of Muslim rule. Aibak completed only the first story.</p>
+                </div>
+                <div class="timeline-item">
+                    <h3>c. 1220 CE: Expansion <span class="ruler">Shamsuddin Iltutmish</span></h3>
+                    <p>Iltutmish, Aibak's successor, added three more stories, bringing the tower to four levels.</p>
+                </div>
+                <div class="timeline-item">
+                    <h3>1368 CE: Restoration <span class="ruler">Firuz Shah Tughlaq</span></h3>
+                    <p>After lightning damage, Tughlaq repaired and added the fifth and final story, using a distinctive mix of red sandstone and white marble.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="features" class="card">
+            <h2><i class="fas fa-cogs"></i> Architectural Highlights</h2>
+            <div class="feature-list">
+                <div class="feature-item">
+                    <h4>Height & Structure</h4>
+                    <p>The Minar stands at *72.5m* with *5 storeys*, each with a projecting balcony. The tower's diameter dramatically tapers from 14.3m at the base to 2.7m at the top.</p>
+                </div>
+                <div class="feature-item">
+                    <h4>Materials & Design</h4>
+                    <p>The lower three storeys are of *red/buff sandstone* with alternating angular and rounded flutings. The upper two incorporate *white marble*, showing Tughlaq's influence.</p>
+                </div>
+                <div class="feature-item">
+                    <h4>Inscriptions</h4>
+                    <p>The surfaces are covered with bands of intricate calligraphy featuring *Quranic verses* and historical records in Arabic and Nagari scripts.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="complex-monuments" class="card">
+            <h2><i class="fas fa-building"></i> The Qutub Complex</h2>
+            <p>Explore the other important monuments surrounding the Minar:</p>
+            <div class="accordion">
+                <button class="accordion-btn" onclick="toggleInfo('quwwat-info')">Quwwat-ul-Islam Mosque</button>
+                <div class="accordion-panel" id="quwwat-info">
+                    <p>One of the earliest surviving mosques in India, constructed by Aibak, famously built using materials salvaged from 27 demolished Hindu and Jain temples.</p>
+                </div>
+
+                <button class="accordion-btn" onclick="toggleInfo('ironpillar-info')">Iron Pillar of Delhi</button>
+                <div class="accordion-panel" id="ironpillar-info">
+                    <p>A metallurgical marvel dating back to the *4th century CE* (predating the complex), renowned for its exceptional resistance to rust and corrosion.</p>
+                </div>
+
+                <button class="accordion-btn" onclick="toggleInfo('alai-darwaza-info')">Alai Darwaza</button>
+                <div class="accordion-panel" id="alai-darwaza-info">
+                    <p>A ceremonial gateway built by Ala-ud-din Khilji, marking the earliest example of the use of a true arch and dome in India.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Qutub Minar Information | UNESCO World Heritage Site</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

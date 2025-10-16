@@ -1,0 +1,169 @@
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f7f7f7;
+    color: #333;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+header {
+    background-color: #8B4513; /* Saddle Brown - Sandstone Red */
+    color: white;
+    padding: 30px 0;
+    text-align: center;
+    border-bottom: 5px solid #FFD700; /* Gold/Victory Accent */
+}
+
+header h1 {
+    margin-bottom: 5px;
+    font-size: 2.5em;
+}
+
+main {
+    padding-top: 40px;
+}
+
+.card {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    color: #8B4513;
+    border-bottom: 2px solid #ccc;
+    padding-bottom: 10px;
+    margin-top: 0;
+    font-size: 1.8em;
+}
+
+/* Image Styling */
+.monument-img {
+    display: block;
+    width: 100%;
+    max-height: 400px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin: 20px 0;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+/* Timeline Styling */
+.timeline {
+    border-left: 3px solid #FFD700;
+    padding-left: 20px;
+    margin: 20px 0;
+}
+
+.timeline-item {
+    margin-bottom: 25px;
+    position: relative;
+}
+
+.timeline-item::before {
+    content: '';
+    position: absolute;
+    left: -32px;
+    top: 5px;
+    width: 15px;
+    height: 15px;
+    background-color: #8B4513;
+    border-radius: 50%;
+    border: 3px solid white;
+}
+
+.timeline-item h3 {
+    color: #333;
+    margin-top: 0;
+    margin-bottom: 5px;
+}
+
+.timeline-item .ruler {
+    font-style: italic;
+    font-weight: bold;
+    color: #008080; /* Teal for ruler name */
+}
+
+/* Feature List Styling */
+.feature-list {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.feature-item {
+    flex: 1;
+    min-width: 250px;
+    padding: 15px;
+    border: 1px solid #eee;
+    border-radius: 5px;
+    background-color: #f9f9f9;
+}
+
+.feature-item h4 {
+    color: #008080;
+    margin-top: 0;
+}
+
+/* Accordion (Complex Monuments) Styling */
+.accordion-btn {
+    background-color: #008080; /* Teal for buttons */
+    color: white;
+    cursor: pointer;
+    padding: 12px 15px;
+    width: 100%;
+    text-align: left;
+    border: none;
+    outline: none;
+    transition: background-color 0.4s;
+    font-size: 1em;
+    margin-top: 5px;
+    border-radius: 5px;
+}
+
+.accordion-btn:hover {
+    background-color: #005f5f;
+}
+
+.accordion-panel {
+    padding: 0 18px;
+    background-color: white;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.2s ease-out;
+    border-left: 3px solid #8B4513;
+}
+
+.accordion-panel p {
+    padding-top: 10px;
+    margin-bottom: 10px;
+}
+
+/* Footer Styling */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 40px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+    .feature-list {
+        flex-direction: column;
+    }
+    header h1 {
+        font-size: 2em;
+    }
+}
